@@ -1,0 +1,95 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+            scroll-behavior: smooth;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+:root {
+    --bg-color: #080808;
+    --second-bg-color: #101010;
+    --text-color: white;
+    --main-color: #ea500c;
+}
+
+html {
+    font-size: 60%;
+    overflow-x: hidden;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.contact {
+    background-color: var(--bg-color);
+}
+
+.contact h2 {
+    font-size: 5rem;
+    text-align: center;
+    margin-top: 5rem;
+}
+
+span {
+    background: linear-gradient(
+        270deg,
+        #DF8908 10%,
+        #ff1d15
+    );
+    background-clip: text;
+    color: transparent;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 1rem 3rem;
+    background-color: var(--main-color);
+    box-shadow: 0 0 15px var(--main-color);
+    border-radius: 10%;
+    font-size: 1.8rem;
+    color: black;
+    border: 2px solid transparent;
+    font-weight: 600;
+    transition: 0.3s ease-in-out;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px var(--text-color),
+                0 0 15px var(--main-color);
+}
+
+.contact form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin: 5rem;
+}
+
+.contact form .input-box input,
+.contact form textarea {
+    width: 100%;
+    padding: 2.5rem;
+    font-size: 1.7rem;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    border-radius: 10px;
+    border: 2px solid var(--main-color);
+    margin: 1.4rem 0;
+    resize: none;
+}
+
+@media(max-width:1285px){
+    #menu-icon{
+        display: block;
+    }
+    .contact{
+        flex-direction: column;
+    }
+}
