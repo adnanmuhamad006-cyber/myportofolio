@@ -339,61 +339,6 @@ section {
     font-size: 6rem;
 }
 
-
-
-@media(max-width:765px){
-    #menu-icon{
-        display: block;
-    }
-    .navbar{
-        position: absolute;
-        top: 100%;
-        right: 0;
-        width: 50%;
-        padding: 1rem 3rem;
-        background: rgba(0, 0, 0, 0.852);
-        border-bottom-left-radius: 2rem;
-        border-left: 2px solid var(--main-color);
-        border-bottom: 2px solid var(--main-color);
-        display: none;
-    }   
-    .navbar a{
-        display: block;
-        font-size: 2rem;
-        margin: 2rem;
-        color: var(--text-color);
-    }
-    .navbar.active{
-        display: block;
-    }
-    .gradient-btn{
-        display: none;
-    }
-    .home{
-        flex-direction: column-reverse;
-        margin: 5rem;
-        gap: 5rem;
-    }
-    .home-content{
-        align-items: center;
-        text-align: center;
-    }
-    .home-img img{
-        width: 56vw;
-    }
-    .about{
-        flex-direction: column-reverse;
-        text-align: center;
-    }
-    .about h2{
-        text-align: center;
-        margin: 2rem 0;
-    }
-    .about img{
-        width: 50vw;
-    }
-}
-
 /* project */
 
 .project {
@@ -478,7 +423,21 @@ section {
     font-size: 16px;
 }
 
+/* FIXED MOBILE RESPONSIVE */
+
 @media(max-width:1285px){
+    html {
+        font-size: 55%;
+    }
+    
+    header {
+        padding: 2rem 5%;
+    }
+    
+    section {
+        padding: 8rem 5%;
+    }
+    
     #menu-icon{
         display: block;
     }
@@ -488,7 +447,7 @@ section {
         right: 0;
         width: 50%;
         padding: 1rem;
-        background: rgba(0, 0, 0, 0.8);
+        background: rgba(0, 0, 0, 0.95);
         border-bottom-left-radius: 2rem;
         border-left: 2px solid var(--main-color);
         border-bottom: 2px solid var(--main-color);
@@ -509,24 +468,169 @@ section {
     .home{
         flex-direction: column-reverse;
         margin: 5rem 0;
-        gap: 5rem;
+        gap: 3rem;
     }
     .home-content{
         align-items: center;
         text-align: center;
     }
+    .home-content h1 {
+        font-size: 5rem;
+    }
+    .home-content h3 {
+        font-size: 2.5rem;
+    }
+    .home-content p {
+        font-size: 1.6rem;
+    }
     .home-img img{
-        width: 50vw;
+        width: 70vw;
+        max-width: 400px;
     }
     .about{
         flex-direction: column-reverse;
         text-align: center;
+        gap: 3rem;
     }
     .about h2{
         text-align: center;
         margin: 2rem 0;
+        font-size: 5rem;
     }
-    .about img{
-        width: 46vw;
+    .about-img img{
+        width: 70vw;
+        max-width: 400px;
+    }
+    .heading {
+        font-size: 5rem;
+    }
+    .service-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    .service-box {
+        height: auto;
+        min-height: 350px;
+    }
+    .project-box {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+    .project-card {
+        padding: 3rem 1.5rem;
+    }
+    .project-card img {
+        max-width: 100%;
+    }
+    .btn-group {
+        flex-direction: column;
+        gap: 2rem;
+        width: 100%;
+    }
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media(max-width:768px){
+    html {
+        font-size: 50%;
+    }
+    
+    .logo {
+        font-size: 2.5rem;
+    }
+    
+    .home-content h1 {
+        font-size: 4rem;
+    }
+    
+    .home-img img{
+        width: 80vw;
+        max-width: 350px;
+    }
+    
+    .about-img img{
+        width: 80vw;
+        max-width: 350px;
+    }
+    
+    .social-icon a {
+        font-size: 2.5rem;
+        padding: 0.8rem;
+        margin: 2rem 0.3rem;
+    }
+}
+
+@media(max-width:480px){
+    html {
+        font-size: 45%;
+    }
+    
+    header {
+        padding: 1.5rem 3%;
+    }
+    
+    section {
+        padding: 6rem 3%;
+    }
+    
+    .logo {
+        font-size: 2rem;
+    }
+    
+    #menu-icon {
+        font-size: 3rem;
+    }
+    
+    .navbar {
+        width: 70%;
+    }
+    
+    .home-content h1 {
+        font-size: 3.5rem;
+    }
+    
+    .home-content h3 {
+        font-size: 2rem;
+    }
+    
+    .home-img img{
+        width: 85vw;
+        max-width: 300px;
+    }
+    
+    .about-img img{
+        width: 85vw;
+        max-width: 300px;
+    }
+    
+    .heading {
+        font-size: 4rem;
+    }
+    
+    .service-box {
+        min-height: 300px;
+    }
+    
+    .service-info h4 {
+        font-size: 3rem;
+    }
+    
+    .service-info p {
+        font-size: 1.2rem;
+    }
+    
+    .project-card h3 {
+        font-size: 2.5rem;
+    }
+    
+    .project-card p {
+        font-size: 1.2rem;
+    }
+    
+    .footer ul li {
+        margin: 0 10px;
     }
 }
